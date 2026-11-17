@@ -1,0 +1,27 @@
+Moray eel in a hole (Coral Reef and Underwater Scenery)
+Source: https://3dassets.dev/assets/underwater-reef-worlds-moray-eel-73fafa1c
+Model: https://cdn.3dassets.dev/assets/7073/v1/model.glb
+License: CC0 1.0 Universal (public domain dedication; no attribution required)
+The original GLB is included. MorayEel_CC0.fbx is a Unity import-friendly conversion.
+
+Brain coral
+Source: https://3dassets.dev/assets/underwater-reef-worlds-brain-coral-97992b75
+Model: https://cdn.3dassets.dev/assets/6990/v1/model.glb
+License: CC0 1.0 Universal
+
+Sea fan
+Source: https://3dassets.dev/assets/underwater-reef-worlds-sea-fan-b04ba116
+Model: https://cdn.3dassets.dev/assets/7004/v1/model.glb
+License: CC0 1.0 Universal
+
+Kelp forest clump
+Source: https://3dassets.dev/assets/underwater-reef-worlds-kelp-forest-clump-bf2fd8c3
+Model: https://cdn.3dassets.dev/assets/7035/v1/model.glb
+License: CC0 1.0 Universal
+
+Hermit crab on sand
+Source: https://3dassets.dev/assets/underwater-reef-worlds-hermit-crab-176540c1
+Model: https://cdn.3dassets.dev/assets/7034/v1/model.glb
+License: CC0 1.0 Universal
+
+Original GLB downloads and Unity-ready FBX conversions are stored in FreeReefAssets/.
